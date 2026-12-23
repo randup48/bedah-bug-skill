@@ -68,5 +68,11 @@ Dampak lain: tempat lain dengan pola sama, data yang perlu dibereskan
 Belum dicek: …
 ```
 
+## Dasar keputusan
+[dasar.md](reference/dasar.md) mencatat sumber tiap aturan, kekuatan buktinya (**A** standar · **B** riset · **C** panduan ahli · **D** pendapat), dan batasnya.
+- Mengusulkan sesuatu yang mengubah hasil → sebut dasarnya dan tingkatnya. Tingkat D ditawarkan sebagai pilihan, tidak disebut aturan.
+- Keputusan baru yang belum ada di sana → cari sumbernya dulu, termasuk yang membantah. Tidak ketemu → bilang terus terang bahwa itu pendapat.
+- Jangan pernah mengarang sumber, angka, atau kutipan.
+
 ## Selesai berarti
 Langkah reproduksi awal tidak lagi memunculkan bug, ada test yang tadinya merah, tidak ada sisa percobaan di diff, dan tingkat keyakinannya disebut jujur.

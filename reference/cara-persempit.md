@@ -9,7 +9,7 @@ git bisect good <commit/tag>   # yang terakhir diketahui benar
 # uji, lalu: git bisect good | bad | skip (tidak bisa dibuild)
 git bisect reset               # selalu, walau berhenti di tengah
 ```
-Punya perintah yang keluar 0 saat benar dan 1 saat rusak → `git bisect run <perintah>`; keluar 125 berarti lewati. Script pengujinya disimpan **di luar** repo supaya tidak
+Punya perintah yang keluar 0 saat benar dan 1 saat rusak → `git bisect run <perintah>`; keluar 125 berarti lewati, 1–127 selain itu berarti rusak, dan di atas 127 menghentikan bisect. Script pengujinya disimpan **di luar** repo supaya tidak
 ikut berubah antar-commit. 100 commit selesai dalam sekitar 7 percobaan. Dependensi berubah di rentang itu → `npm ci` ikut dijalankan di tiap langkah.
 
 ## Belah dua, bukan baca semua
